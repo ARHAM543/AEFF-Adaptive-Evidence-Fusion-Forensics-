@@ -6,6 +6,8 @@
 
 ## Architecture Diagram
 
+![AEFF System Architecture](results/Architecture-AEFF.jpg)
+
 ```mermaid
 flowchart TD
     IMG["Input Image (RGB 3x224x224)"] --> SP["Spatial Branch<br/>EfficientNet-B0 (1280-D)"]
