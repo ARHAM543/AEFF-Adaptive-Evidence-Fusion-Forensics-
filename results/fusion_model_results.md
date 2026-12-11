@@ -134,7 +134,10 @@ All current **EfficientNet-B0** branch and fusion results above were trained and
 
 | Split Ratio (Train / Val / Test) | Seed | Train / Val / Test Counts | Auth Acc (%) | Auth F1 (%) | ROC-AUC (%) | Family Macro-F1 (%) | Gen Macro-F1 (%) | Status |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **70 / 15 / 15** | `42` | `42,702 / 9,151 / 9,147` | **97.77** | **98.06** | **99.73** | **99.94** | **97.92** | **Measured (Baseline)** |
+| **70 / 15 / 15** | `42` | `42,702 / 9,151 / 9,147` | 97.77 | 98.06 | 99.73 | **99.94** | **97.92** | **Measured (Baseline)** |
+| **80 / 10 / 10** | `42` | `48,804 / 6,100 / 6,096` | **97.97** | **98.23** | **99.74** | 99.88 | 97.30 | **Measured** |
+
+- **80/10/10 vs. 70/15/15 Takeaway:** Increasing the training split to 80% (`48,804` images) improved **Authenticity Accuracy** (`97.77%` → **97.97%**), **Auth F1** (`98.06%` → **98.23%**), **ROC-AUC** (`99.73%` → **99.74%**), and calibration (**ECE** `0.0121` → **0.0102**, **Brier** `0.0185` → **0.0170**), while **Family Macro-F1** (`99.88%`) and **Generator Macro-F1** (`97.30%`) were slightly lower on the smaller `6,096`-image test set.
 
 > [!NOTE]
 > When running new split experiments, regenerate `manifests/` via `src/data/split_dataset.py` and retrain **both** the 4 branch checkpoints (`src/train_branch.py`) and the fusion network (`src/train_fusion.py`) before evaluating on `manifests/test.csv` to prevent train-to-test data leakage.
