@@ -1,0 +1,5 @@
+Experiment,Training Detector,Test Dataset Family,Evaluation Type,Accuracy (%),Precision (%),Recall (%),F1-Score (%),Macro F1 (%),ROC-AUC (%)
+Exp 1,GANDetector,GAN,Same-Domain,97.45,96.61,98.35,97.47,97.45,99.69
+Exp 2,GANDetector,Diffusion,Cross-Domain,50.54,69.44,1.85,3.61,35.17,70.46
+Exp 3,DiffusionDetector,Diffusion,Same-Domain,99.07,99.4,98.74,99.07,99.07,99.94
+Exp 4,DiffusionDetector,GAN,Cross-Domain,58.0,61.7,42.2,50.12,56.92,61.06

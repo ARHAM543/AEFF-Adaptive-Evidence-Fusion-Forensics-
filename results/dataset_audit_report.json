@@ -1,0 +1,93 @@
+{
+  "stats": {
+    "ProGAN_real": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\ProGAN\\0_real",
+      "total_files": 4000,
+      "valid_files": 4000,
+      "corrupt_files": 0
+    },
+    "ProGAN_fake": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\ProGAN\\1_fake",
+      "total_files": 4000,
+      "valid_files": 4000,
+      "corrupt_files": 0
+    },
+    "R3GAN_real": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\R3GAN\\0_real",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    },
+    "R3GAN_fake": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\R3GAN\\1_fake",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    },
+    "StyleGAN-XL_real": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\StyleGAN-XL\\0_real",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    },
+    "StyleGAN-XL_fake": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\StyleGAN-XL\\1_fake",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    },
+    "SD1.4_real": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\sdv1.4\\0_real",
+      "total_files": 1000,
+      "valid_files": 1000,
+      "corrupt_files": 0
+    },
+    "SD1.4_fake": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\sdv1.4\\1_fake",
+      "total_files": 10000,
+      "valid_files": 10000,
+      "corrupt_files": 0
+    },
+    "FLUX_real": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\FLUX1-dev\\0_real",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    },
+    "FLUX_fake": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\FLUX1-dev\\1_fake",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    },
+    "Midjourney_real": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\Midjourney\\0_real",
+      "total_files": 3000,
+      "valid_files": 3000,
+      "corrupt_files": 0
+    },
+    "Midjourney_fake": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\Midjourney\\1_fake",
+      "total_files": 3000,
+      "valid_files": 3000,
+      "corrupt_files": 0
+    },
+    "SD3_real": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\SD3\\0_real",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    },
+    "SD3_fake": {
+      "folder": "C:\\Users\\arham\\Desktop\\Projects\\EDI-5\\Datasets\\SD3\\1_fake",
+      "total_files": 4500,
+      "valid_files": 4500,
+      "corrupt_files": 0
+    }
+  },
+  "corrupt_files": [],
+  "duplicate_groups_count": 33,
+  "real_fake_leaks_count": 0,
+  "cross_source_dups_count": 2,
+  "within_class_dups_count": 31
+}

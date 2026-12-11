@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Model checkpoints & large binaries
+checkpoints/
+checkpoints_70_15_15/
+*.pth
+*.pt
+*.onnx
+
+# Logs & temporary outputs
+outputs/
+*.log
+
+# Large dataset manifests / splits backups
+manifests_70_15_15/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

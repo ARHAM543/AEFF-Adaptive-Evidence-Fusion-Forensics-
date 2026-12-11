@@ -1,0 +1,65 @@
+# AEFF - Adaptive Evidence-Fusion Forensics Configuration
+
+project:
+  name: "AEFF"
+  version: "1.0.0"
+  random_seed: 42
+
+paths:
+  dataset_root: "C:/Users/arham/Desktop/Projects/EDI-5/Datasets"
+  manifests_dir: "C:/Users/arham/Desktop/Projects/EDI-5/AEFF/manifests"
+  checkpoints_dir: "C:/Users/arham/Desktop/Projects/EDI-5/AEFF/checkpoints"
+  results_dir: "C:/Users/arham/Desktop/Projects/EDI-5/AEFF/results"
+  outputs_dir: "C:/Users/arham/Desktop/Projects/EDI-5/AEFF/outputs"
+
+dataset:
+  img_size: [224, 224]
+  num_workers: 4
+  batch_size: 32
+  pin_memory: true
+  generators:
+    - "ProGAN"
+    - "R3GAN"
+    - "StyleGAN-XL"
+    - "SD1.4"
+    - "FLUX"
+    - "Midjourney"
+    - "SD3"
+  families:
+    - "GAN"
+    - "Diffusion"
+
+normalization:
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+branches:
+  spatial:
+    backbone: "efficientnet_b0"
+    pretrained: true
+    input_channels: 3
+    feature_dim: 1280
+  frequency:
+    input_channels: 1
+    feature_dim: 256
+  residual:
+    input_channels: 3
+    feature_dim: 256
+    filter_type: "laplacian" # laplacian or high_pass
+  representation:
+    backbone: "efficientnet_b0"
+    pretrained: true
+    input_channels: 3
+    feature_dim: 1280
+
+loss_weights:
+  lambda_auth: 1.0
+  lambda_family: 0.5
+  lambda_generator: 0.5
+
+training:
+  epochs: 10
+  lr: 0.0001
+  weight_decay: 0.01
+  amp: true
+
